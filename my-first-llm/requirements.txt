@@ -1,0 +1,2 @@
+# Stage 1 needs only NumPy. Later stages add PyTorch (see README).
+numpy>=1.26

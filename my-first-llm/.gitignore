@@ -1,0 +1,6 @@
+# Downloaded datasets and trained weights stay on your machine
+data/
+*.npz
+*.pt
+__pycache__/
+.venv/
