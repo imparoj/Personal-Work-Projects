@@ -9,6 +9,22 @@ cd 01-numpy-network
 python gradcheck.py   # proves the hand-written backprop is correct
 python train.py       # downloads MNIST (~11 MB) on first run, then trains
 ```
+
+## Use it: draw a digit in your browser
+After training, start the local web page:
+```bash
+python app.py
+```
+Open http://localhost:8000 (Cmd+click the link in Terminal). Draw a digit with
+your mouse or trackpad and watch the model's guess and its confidence for each
+digit. Press Ctrl+C in Terminal to stop it. It runs only on your computer: no
+login, nothing is sent anywhere. If it says no weights were found, run
+`python train.py` first.
+
+Tips: draw one big digit that fills most of the box. Try messy handwriting,
+digits drawn tiny, or a letter, and see how it fails. Then retrain with
+`--hidden 8` and compare.
+
 Try: `python train.py --hidden 32`, `--lr 0.01`, `--lr 1.0`, `--epochs 30`.
 
 ## Read the code in this order
